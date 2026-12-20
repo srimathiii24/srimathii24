@@ -123,7 +123,7 @@ Areas of experience and learning:
 
 📜 Certifications
 
-- AI Engineer Bootcamp – Paulo Dichone
+
 - Introduction to Generative AI – Coursera
 - Responsive Web Design – freeCodeCamp
 
